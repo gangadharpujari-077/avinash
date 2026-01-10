@@ -24,7 +24,7 @@ export default function LandingPage() {
             <div className="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center">
               <Shield className="w-6 h-6 text-white" />
             </div>
-            <span className="text-2xl font-bold text-slate-900">Veritas AI</span>
+            <span className="text-2xl font-bold text-slate-900">NeouroAI</span>
           </div>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#features" className="text-slate-600 hover:text-slate-900 transition-colors">Features</a>
@@ -185,7 +185,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Shield className="w-6 h-6 text-indigo-400" />
-            <span className="text-xl font-bold text-white">Veritas AI</span>
+            <span className="text-xl font-bold text-white">NeouroAI </span>
           </div>
           <p className="text-sm">Integrity in Every Interaction</p>
         </div>
